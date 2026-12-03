@@ -1,0 +1,14 @@
+{
+  "_huong-dan": "Cấu hình chung của kho. 'url-goc': địa chỉ website sau khi đưa lên hosting (ví dụ https://hoc-claude.example.vn), cần cho RSS và sitemap. 'thu-muc-xuat': thư mục chứa website đã dựng ('site', hoặc 'docs' nếu dùng GitHub Pages kiểu Deploy from a branch). 'phat-hanh': 'khong' | 'pull-request' | 'tu-dong', xem cong-cu/QUY-TRINH-CAP-NHAT.md mục 9. 'kenh-theo-doi': danh sách {ten, url, mo-ta} hiện ở đầu trang Có gì mới.",
+  "ten": "Claude Toàn Thư",
+  "khau-hieu": "Tự học Claude từ con số 0",
+  "mo-ta": "Quyển toàn thư tiếng Việt cho người mới bắt đầu: bài ngắn, có lộ trình, ví dụ, sơ đồ và bài tập. Nội dung được đối chiếu với nguồn chính thức của Anthropic và bổ sung mỗi khi Claude thay đổi.",
+  "url-goc": "",
+  "ngay-ra-mat": "2026-12-02",
+  "so-ngay-moi": 14,
+  "han-du-kien-ngay": 45,
+  "han-bai-ngay": 90,
+  "kenh-theo-doi": [],
+  "thu-muc-xuat": "site",
+  "phat-hanh": "pull-request"
+}

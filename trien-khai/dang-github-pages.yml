@@ -1,0 +1,56 @@
+# ĐĂNG WEBSITE LÊN GITHUB PAGES MỖI KHI NHÁNH main THAY ĐỔI
+#
+# Cách dùng:
+#   1. Chép tệp này thành  .github/workflows/dang-github-pages.yml  trong kho GitHub.
+#   2. Trong kho GitHub: Settings > Pages > Build and deployment > Source, chọn "GitHub Actions".
+#   3. Điền địa chỉ website vào "url-goc" trong noi-dung/cau-hinh.json
+#      (ví dụ https://ten-tai-khoan.github.io/ten-kho hoặc tên miền riêng của anh/chị).
+#
+# Mỗi lần nhánh main có thay đổi, GitHub tự dựng lại website từ noi-dung/ rồi đăng lên.
+# Nếu nội dung có lỗi (liên kết hỏng, thiếu nguồn...), bước dựng dừng lại và bản đang chạy được giữ nguyên.
+# Số phiên bản các action bên dưới lấy theo tài liệu GitHub tháng 12/2026.
+# Khi GitHub báo một action đã cũ, nâng số phiên bản theo đúng gợi ý trong cảnh báo.
+
+name: Dựng và đăng lên GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  dung:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lấy mã nguồn
+        uses: actions/checkout@v6
+
+      - name: Chuẩn bị GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Dựng website (có lỗi thì dừng tại đây)
+        run: python3 cong-cu/dung.py
+
+      - name: Đóng gói thư mục site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  dang:
+    needs: dung
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Đăng lên GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,23 @@
+# KIỂM TRA NỘI DUNG CỦA MỖI PULL REQUEST (dùng khi "phat-hanh" là "pull-request")
+#
+# Cách dùng: chép tệp này thành  .github/workflows/kiem-tra-noi-dung.yml  trong kho GitHub.
+# Mỗi pull request sẽ có dấu xanh (nội dung hợp lệ) hoặc dấu đỏ (có lỗi, bấm vào để xem dòng "LỖI").
+# Chỉ nên gộp pull request khi có dấu xanh.
+
+name: Kiểm tra nội dung
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kiem-tra:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lấy mã nguồn
+        uses: actions/checkout@v6
+
+      - name: Kiểm tra cấu trúc, liên kết, nguồn dẫn
+        run: python3 cong-cu/dung.py --kiem-tra

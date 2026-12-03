@@ -1,0 +1,12 @@
+# Website đã dựng: GitHub tự dựng lại từ noi-dung/ nên không cần lưu trong kho.
+# Nếu dùng GitHub Pages kiểu "Deploy from a branch" với thư mục docs/, đặt "thu-muc-xuat": "docs"
+# trong noi-dung/cau-hinh.json; thư mục docs/ không nằm trong danh sách bỏ qua này.
+site/
+
+# Tệp tạm của máy và của các ứng dụng
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.obsidian/
+.trash/

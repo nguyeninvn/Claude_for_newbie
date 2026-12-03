@@ -1,0 +1,11 @@
+{
+  "lan-quet-cuoi": "2026-12-02",
+  "ghi-chu": "Tệp này do quy trình cập nhật hằng ngày ghi. 'lan-quet-cuoi' là ngày gần nhất đã đối chiếu các nguồn chính thức; 'muc-moi-nhat-da-xu-ly' là ngày của mục mới nhất đã đưa vào kho ở từng nguồn.",
+  "muc-moi-nhat-da-xu-ly": {
+    "release-notes-ung-dung": "2026-12-01",
+    "anthropic-news": "2026-11-20",
+    "claude-blog": "2026-11-17",
+    "release-notes-nen-tang": "2026-11-09"
+  },
+  "bai-soat-gan-nhat": ""
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi" data-goc="{{goc}}" data-so-ngay-moi="{{so-ngay-moi}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>{{tieu-de-trang}}</title>
+<meta name="description" content="{{mo-ta}}">
+{{the-dau}}
+<link rel="icon" href="{{goc}}assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{ten-kho}}: có gì mới" href="{{goc}}feed.xml">
+<link rel="stylesheet" href="{{goc}}assets/app.css?v={{phien-ban}}">
+<script src="{{goc}}assets/som.js?v={{phien-ban}}"></script>
+</head>
+<body class="trang-{{loai}} {{lop-than}}">
+<a class="bo-qua" href="#noi-dung">Bỏ qua, tới nội dung</a>
+<header class="dau-trang">
+  <a class="ten-kho" href="{{goc}}index.html" aria-label="{{ten-kho}}, về trang chủ">
+    <svg class="dau-hieu" viewBox="0 0 40 40" aria-hidden="true"><rect class="dh-o" x="2" y="2" width="36" height="36" rx="4"/><path class="dh-ke" d="M20 2v36M2 20h36"/><path class="dh-c" d="M28.5 13.5a10 10 0 1 0 0 13"/></svg>
+    <span>{{ten-kho}}</span>
+  </a>
+  <nav class="dau-nav" aria-label="Các trang chính">
+    <a href="{{goc}}lo-trinh.html">Lộ trình</a>
+    <a href="{{goc}}thu-vien-prompt.html">Thư viện prompt</a>
+    <a href="{{goc}}thuat-ngu.html">Thuật ngữ</a>
+    <a href="{{goc}}cap-nhat.html" data-cn-link>Có gì mới</a>
+  </nav>
+  <div class="dau-nut">
+    <button type="button" class="nut-tim" data-mo-tim aria-haspopup="dialog">Tìm trong kho</button>
+    <button type="button" class="nut-gd" data-doi-giao-dien aria-label="Đổi giữa nền giấy sáng và bảng tối"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="gd-tron" cx="12" cy="12" r="5"/><path class="gd-tia" d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></button>
+    <button type="button" class="nut-ml" data-mo-ml aria-controls="muc-luc" aria-expanded="false">Mục lục</button>
+  </div>
+</header>
+<div class="khung">
+  <nav class="muc-luc" id="muc-luc" aria-label="Mục lục toàn kho">
+    <button type="button" class="nut nut-nho ml-dong" data-dong-ml>Đóng mục lục</button>
+    {{muc-luc}}
+  </nav>
+  <main id="noi-dung" tabindex="-1">
+{{noi-dung}}
+  </main>
+</div>
+<footer class="chan-trang">
+  <p><strong>{{ten-kho}}</strong> là kho tư liệu học tập độc lập, không phải trang chính thức của Anthropic. Claude là sản phẩm và nhãn hiệu của Anthropic. Tính năng, giá và giới hạn thay đổi thường xuyên, nên hãy đối chiếu với nguồn chính thức được dẫn trong từng bài.</p>
+  <ul class="chan-lk">
+    <li><a href="{{goc}}gioi-thieu.html">Kho này được cập nhật thế nào</a></li>
+    <li><a href="{{goc}}cap-nhat.html">Có gì mới</a></li>
+    <li><a href="{{goc}}feed.xml">Nguồn tin RSS</a></li>
+  </ul>
+</footer>
+<div class="tim" id="tim" hidden>
+  <div class="tim-hop" role="dialog" aria-modal="true" aria-labelledby="tim-nhan">
+    <div class="tim-dau"><label id="tim-nhan" for="tim-o">Tìm trong kho</label><button type="button" class="nut nut-nho" data-dong-tim>Đóng</button></div>
+    <input id="tim-o" type="search" placeholder="Ví dụ: tóm tắt PDF, gói Pro, trí nhớ" autocomplete="off" spellcheck="false">
+    <p class="tim-goi" data-tim-goi>Gõ ít nhất 2 ký tự. Không cần gõ dấu.</p>
+    <ol class="tim-kq" data-tim-kq></ol>
+  </div>
+</div>
+<div class="man-che" data-man-che hidden></div>
+<script src="{{goc}}assets/du-lieu-kho.js" defer></script>
+<script src="{{goc}}assets/app.js?v={{phien-ban}}" defer></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+# MẪU .htaccess CHO HOSTING APACHE (cPanel, DirectAdmin...)
+#
+# Cách dùng, chọn một trong hai:
+#   a) Chép nội dung này thành tệp  trien-khai/kem-theo/.htaccess  trong kho. Mỗi lần dựng,
+#      tệp được đưa vào gốc website và đi theo website lên hosting. Đây là cách nên dùng.
+#   b) Hoặc tạo thẳng tệp ".htaccess" cạnh index.html trên hosting. Công cụ dựng và bước đồng bộ FTP
+#      không xóa tệp này.
+#
+# Nếu website nằm trong thư mục con (ví dụ /hoc-claude/), sửa dòng bên dưới thành /hoc-claude/404.html
+# và điền "url-goc" tương ứng trong noi-dung/cau-hinh.json.
+# Nếu hosting báo lỗi 500 sau khi thêm tệp, hãy bỏ bớt từng khối <IfModule> để tìm khối hosting không hỗ trợ.
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "no-referrer"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+
+  # Trang và nguồn tin: xem lại sau 10 phút để người học sớm thấy cập nhật
+  <FilesMatch "\.(html|xml)$">
+    Header set Cache-Control "public, max-age=600"
+  </FilesMatch>
+  # CSS, JS có kèm mã phiên bản trên địa chỉ nên giữ lâu được
+  <FilesMatch "\.(css|js|svg)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  # Hai tệp dữ liệu đổi theo từng lần cập nhật
+  <FilesMatch "^du-lieu-(kho|tim-kiem)\.js$">
+    Header set Cache-Control "public, max-age=600"
+  </FilesMatch>
+  <FilesMatch "\.woff2$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType font/woff2 .woff2
+  AddCharset utf-8 .html .css .js .xml
+</IfModule>
+
+<IfModule mod_deflate.c>
+  <IfModule mod_filter.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript application/xml image/svg+xml
+  </IfModule>
+</IfModule>

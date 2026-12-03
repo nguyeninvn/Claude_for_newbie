@@ -1,0 +1,6 @@
+# Giữ xuống dòng kiểu LF trên mọi máy, để công cụ dựng cho kết quả giống nhau ở Windows, macOS và Linux
+* text=auto eol=lf
+*.woff2 binary
+*.png binary
+*.jpg binary
+*.ico binary

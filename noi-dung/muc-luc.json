@@ -1,0 +1,123 @@
+{
+  "_huong-dan": "MỤC LỤC CHUẨN của kho. Thứ tự phần và bài ở đây quyết định thứ tự trên website. 'pham-vi' mô tả những chủ đề thuộc về mỗi phần, dùng để xếp tin mới và bài mới vào đúng chỗ. Thêm bài mới: tạo tệp noi-dung/bai/<id>.md rồi thêm <id> vào danh sách 'bai' của phần phù hợp.",
+  "phan": [
+    {
+      "id": "khoi-dong",
+      "ten": "Khởi động",
+      "ten-ngan": "Khởi động",
+      "cap-do": "Nhập môn",
+      "mo-ta": "Hiểu Claude là gì, chọn gói, cài đặt và có cuộc trò chuyện đầu tiên.",
+      "ket-qua": "bạn tự tin mở Claude, nhờ được việc đầu tiên và biết những điều cần tránh.",
+      "pham-vi": ["giới thiệu chung về Claude và Anthropic", "mô hình mới, mô hình bị gỡ, tên và phiên bản mô hình", "gói dịch vụ, giá, quyền lợi theo gói", "ứng dụng web, máy tính, điện thoại, nơi dùng mới", "đăng ký, đăng nhập, giao diện cơ bản", "nguyên tắc an toàn cơ bản"],
+      "bai": ["claude-la-gi", "claude-hoat-dong-the-nao", "cac-mo-hinh-claude", "cac-goi-dich-vu", "dung-claude-o-dau", "cuoc-tro-chuyen-dau-tien", "nam-nguyen-tac-an-toan"]
+    },
+    {
+      "id": "viet-prompt",
+      "ten": "Nói chuyện với Claude",
+      "ten-ngan": "Viết prompt",
+      "cap-do": "Cơ bản",
+      "mo-ta": "Nghệ thuật viết lời nhờ: cung cấp bối cảnh, cho ví dụ, yêu cầu định dạng, góp ý và kiểm chứng.",
+      "ket-qua": "bạn viết được lời nhờ rõ ràng, biết sửa qua vài lượt và biết khi nào không nên tin câu trả lời.",
+      "pham-vi": ["kỹ thuật viết prompt, hướng dẫn prompt chính thức thay đổi", "thiết lập thinking và effort", "ảo giác, kiểm chứng, độ tin cậy của câu trả lời"],
+      "bai": ["tu-duy-dong-nghiep-moi", "cong-thuc-prompt", "vi-du-va-tai-lieu", "dinh-dang-dau-ra", "hoi-tiep-va-sua", "yeu-cau-suy-nghi", "loi-thuong-gap", "khi-claude-sai"]
+    },
+    {
+      "id": "tinh-nang",
+      "ten": "Các tính năng cốt lõi",
+      "ten-ngan": "Tính năng",
+      "cap-do": "Cơ bản",
+      "mo-ta": "Tệp và hình ảnh, tìm web và Research, Artifacts, Projects, trí nhớ, cá nhân hóa, Skills, Connectors và giọng nói.",
+      "ket-qua": "bạn biết Claude có những công cụ gì và chọn đúng công cụ cho từng việc.",
+      "pham-vi": ["tải tệp, loại tệp, giới hạn tệp", "tìm web, Research", "artifacts: Docs, Slides, Design, Sheets, Whiteboards, Data, Motion và loại artifact mới", "tạo và sửa tệp, chạy mã", "Projects", "trí nhớ, tìm lại hội thoại, chat ẩn danh, tổng kết tháng", "Instructions, Styles, cài đặt cá nhân", "Skills, Plugins, thư mục và marketplace", "Connectors, MCP, ứng dụng kết nối mới", "giọng nói, đọc chính tả"],
+      "bai": ["tai-tep-va-hinh-anh", "tim-web-va-nghien-cuu", "artifacts", "tao-va-sua-tep", "projects", "tri-nho", "ca-nhan-hoa", "skills-va-plugins", "connectors", "giong-noi"]
+    },
+    {
+      "id": "giao-viec",
+      "ten": "Claude làm việc thay bạn",
+      "ten-ngan": "Giao việc",
+      "cap-do": "Thành thạo",
+      "mo-ta": "Giao việc trọn gói, chạy theo lịch, duyệt web, dùng máy tính, làm việc trong bộ Office và những điều cần biết về an toàn.",
+      "ket-qua": "bạn giao được một việc nhiều bước, đặt được lịch chạy tự động và biết giữ ranh giới an toàn.",
+      "pham-vi": ["tác nhân, Cowork, giao việc dài, chế độ phê duyệt", "tác vụ theo lịch", "Claude in Chrome, trình duyệt tích hợp, trình duyệt đám mây", "computer use, làm việc với thư mục trên máy", "Claude trong Microsoft 365, Google Workspace, Slack, Claude Tag, Claude Meetings", "Claude Code cho người mới", "Claude Duet và các sản phẩm tác nhân mới", "prompt injection, an toàn khi tự động hóa"],
+      "bai": ["tu-tro-ly-den-tac-nhan", "giao-viec-tron-goi", "tac-vu-theo-lich", "claude-in-chrome", "dung-may-tinh", "claude-trong-office", "claude-code-nhap-mon", "an-toan-khi-giao-viec"]
+    },
+    {
+      "id": "hoc-tap",
+      "ten": "Ứng dụng trong học tập",
+      "ten-ngan": "Học tập",
+      "cap-do": "Ứng dụng",
+      "mo-ta": "Dùng Claude làm gia sư, đọc tài liệu khó, học ngoại ngữ, ôn thi và viết luận một cách liêm chính.",
+      "ket-qua": "bạn có quy trình và prompt để học nhanh hơn mà vẫn tự mình hiểu bài.",
+      "pham-vi": ["tính năng và chương trình cho học sinh, sinh viên, nhà giáo", "skill Learning", "Claude for Education, Claude for Teachers"],
+      "bai": ["gia-su-rieng", "doc-hieu-tai-lieu", "hoc-ngoai-ngu", "on-thi", "viet-luan-liem-chinh"]
+    },
+    {
+      "id": "cong-viec",
+      "ten": "Ứng dụng trong công việc",
+      "ten-ngan": "Công việc",
+      "cap-do": "Ứng dụng",
+      "mo-ta": "Email, họp hành, báo cáo, phân tích dữ liệu, thuyết trình, nghiên cứu thị trường và tự động hóa việc lặp lại.",
+      "ket-qua": "bạn áp dụng được Claude vào những việc văn phòng tốn thời gian nhất.",
+      "pham-vi": ["tính năng phục vụ công việc văn phòng", "plugin theo nghề: bán hàng, tài chính, pháp lý, marketing, nhân sự", "công cụ dữ liệu và bảng tính"],
+      "bai": ["email-va-giao-tiep", "hop-hanh", "bao-cao-tai-lieu", "phan-tich-du-lieu", "thuyet-trinh", "nghien-cuu-thi-truong", "tu-dong-hoa-viec-lap"]
+    },
+    {
+      "id": "sang-tao-doi-song",
+      "ten": "Sáng tạo, kinh doanh và đời sống",
+      "ten-ngan": "Sáng tạo",
+      "cap-do": "Ứng dụng",
+      "mo-ta": "Viết lách, động não, thiết kế, tự làm công cụ nhỏ, kinh doanh nhỏ và những việc đời thường.",
+      "ket-qua": "bạn dùng Claude như một bạn đồng hành sáng tạo và một trợ lý cho việc riêng.",
+      "pham-vi": ["khả năng tạo hình ảnh, thiết kế, video", "công cụ cho doanh nghiệp nhỏ", "tính năng đời sống: tài chính cá nhân, mua sắm, du lịch"],
+      "bai": ["viet-sang-tao", "dong-nao-y-tuong", "thiet-ke-hinh-anh", "lam-web-app-nho", "kinh-doanh-nho", "doi-song-hang-ngay"]
+    },
+    {
+      "id": "lam-chu",
+      "ten": "Làm chủ: dùng bền và dùng đúng",
+      "ten-ngan": "Làm chủ",
+      "cap-do": "Làm chủ",
+      "mo-ta": "Quyền riêng tư, giới hạn sử dụng, xử lý sự cố, theo kịp thay đổi và học tiếp.",
+      "ket-qua": "bạn tự chủ trong việc dùng Claude lâu dài và tự cập nhật được kiến thức.",
+      "pham-vi": ["chính sách quyền riêng tư, điều khoản, chính sách sử dụng", "giới hạn sử dụng, usage credits, cách tính hạn mức", "sự cố hệ thống đáng chú ý, thay đổi về hỗ trợ", "khóa học và tài nguyên học tập chính thức"],
+      "bai": ["quyen-rieng-tu", "gioi-han-su-dung", "xu-ly-su-co", "theo-kip-claude", "hoc-tiep"]
+    }
+  ],
+  "lo-trinh-goi-y": [
+    {
+      "id": "mot-gio",
+      "ten": "Một giờ đầu tiên",
+      "cho-ai": "Bạn bận và muốn dùng được ngay hôm nay.",
+      "bai": ["claude-la-gi", "cuoc-tro-chuyen-dau-tien", "tu-duy-dong-nghiep-moi", "cong-thuc-prompt", "hoi-tiep-va-sua", "khi-claude-sai", "nam-nguyen-tac-an-toan"]
+    },
+    {
+      "id": "hoc-sinh-sinh-vien",
+      "ten": "Học sinh, sinh viên",
+      "cho-ai": "Bạn muốn học nhanh hơn mà vẫn tự mình hiểu bài.",
+      "bai": ["claude-la-gi", "cong-thuc-prompt", "khi-claude-sai", "tai-tep-va-hinh-anh", "projects", "gia-su-rieng", "doc-hieu-tai-lieu", "on-thi", "hoc-ngoai-ngu", "viet-luan-liem-chinh"]
+    },
+    {
+      "id": "van-phong",
+      "ten": "Dân văn phòng",
+      "cho-ai": "Bạn muốn bớt thời gian cho email, họp và báo cáo.",
+      "bai": ["cong-thuc-prompt", "dinh-dang-dau-ra", "hoi-tiep-va-sua", "tai-tep-va-hinh-anh", "artifacts", "tao-va-sua-tep", "connectors", "email-va-giao-tiep", "hop-hanh", "bao-cao-tai-lieu", "phan-tich-du-lieu", "thuyet-trinh"]
+    },
+    {
+      "id": "sang-tao-noi-dung",
+      "ten": "Người sáng tạo nội dung",
+      "cho-ai": "Bạn viết, thiết kế và cần ý tưởng mỗi ngày.",
+      "bai": ["tu-duy-dong-nghiep-moi", "vi-du-va-tai-lieu", "hoi-tiep-va-sua", "artifacts", "ca-nhan-hoa", "viet-sang-tao", "dong-nao-y-tuong", "thiet-ke-hinh-anh", "lam-web-app-nho"]
+    },
+    {
+      "id": "chu-shop",
+      "ten": "Chủ shop, kinh doanh nhỏ",
+      "cho-ai": "Bạn làm nhiều việc một mình và cần một trợ lý.",
+      "bai": ["cong-thuc-prompt", "khi-claude-sai", "projects", "tao-va-sua-tep", "kinh-doanh-nho", "email-va-giao-tiep", "nghien-cuu-thi-truong", "viet-sang-tao", "quyen-rieng-tu"]
+    },
+    {
+      "id": "tu-dong-hoa",
+      "ten": "Muốn giao việc và tự động hóa",
+      "cho-ai": "Bạn đã quen cơ bản và muốn Claude tự làm nhiều hơn.",
+      "bai": ["tu-tro-ly-den-tac-nhan", "giao-viec-tron-goi", "skills-va-plugins", "connectors", "tac-vu-theo-lich", "an-toan-khi-giao-viec", "tu-dong-hoa-viec-lap", "gioi-han-su-dung"]
+    }
+  ]
+}

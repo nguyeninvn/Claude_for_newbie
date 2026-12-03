@@ -1,0 +1,80 @@
+# MẪU. Bản đang chạy của kho nằm ở .github/workflows/day-len-hosting.yml (hai tệp cùng nội dung).
+#
+# ĐẨY WEBSITE LÊN HOSTING RIÊNG (cPanel, DirectAdmin...) MỖI KHI NHÁNH main THAY ĐỔI
+#
+# Việc cần làm một lần, trong kho GitHub: Settings > Secrets and variables > Actions > New repository secret.
+# Tạo 4 secret:
+#   FTP_SERVER      máy chủ FTP, ví dụ ftp.tenmien.vn
+#   FTP_USERNAME    tài khoản FTP (nên tạo riêng một tài khoản chỉ vào đúng thư mục của website)
+#   FTP_PASSWORD    mật khẩu của tài khoản đó
+#   FTP_SERVER_DIR  thư mục đích trên hosting, kết thúc bằng dấu /
+#                   Tài khoản FTP đã trỏ thẳng vào thư mục website thì điền ./
+#                   Nếu không thì điền đường dẫn đầy đủ, ví dụ /public_html/hoc-claude/
+# Tùy chọn: FTP_PROTOCOL = ftp nếu hosting không hỗ trợ FTPS (kém an toàn hơn; mặc định là ftps).
+#
+# Mật khẩu chỉ nằm trong GitHub Secrets. Không ghi vào tệp nào của kho và không gửi vào khung chat.
+# Khi chưa đủ 4 secret, workflow chỉ dựng thử website rồi dừng, không đẩy gì lên.
+# Tạo xong secret: mở tab Actions, chọn workflow này, bấm "Run workflow" để đẩy lần đầu.
+#
+# Lần đầu tải toàn bộ website lên. Các lần sau chỉ tải những tệp thay đổi.
+# Tệp đã có sẵn trong thư mục đích mà trùng tên (ví dụ index.html) sẽ bị ghi đè:
+# hãy dùng một thư mục dành riêng cho website này.
+# Muốn kèm tệp .htaccess: đặt vào trien-khai/kem-theo/ (xem trien-khai/kem-theo/DOC-TOI.md).
+# Số phiên bản các action lấy theo tài liệu tháng 12/2026.
+# Khi GitHub báo một action đã cũ, nâng số phiên bản theo đúng gợi ý trong cảnh báo.
+
+name: Đẩy website lên hosting
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'noi-dung/**'
+      - 'giao-dien/**'
+      - 'cong-cu/dung.py'
+      - 'trien-khai/kem-theo/**'
+      - '.github/workflows/day-len-hosting.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: day-len-hosting
+  cancel-in-progress: false
+
+jobs:
+  day-len:
+    runs-on: ubuntu-latest
+    env:
+      DU_THONG_TIN: ${{ secrets.FTP_SERVER != '' && secrets.FTP_USERNAME != '' && secrets.FTP_PASSWORD != '' && secrets.FTP_SERVER_DIR != '' }}
+    steps:
+      - name: Lấy mã nguồn
+        uses: actions/checkout@v6
+
+      - name: Dựng website (có lỗi thì dừng, không đẩy gì lên)
+        run: python3 cong-cu/dung.py
+
+      - name: Chưa đủ thông tin hosting, tạm dừng ở bước dựng
+        if: env.DU_THONG_TIN != 'true'
+        run: echo "::warning::Chưa tạo đủ 4 secret FTP_SERVER, FTP_USERNAME, FTP_PASSWORD, FTP_SERVER_DIR nên website chưa được đẩy lên hosting. Xem HUONG-DAN-VAN-HANH.md."
+
+      - name: Kiểm tra thư mục đích
+        if: env.DU_THONG_TIN == 'true'
+        env:
+          THU_MUC: ${{ secrets.FTP_SERVER_DIR }}
+        run: |
+          case "$THU_MUC" in
+            */) echo "Thư mục đích hợp lệ." ;;
+            *) echo "::error::FTP_SERVER_DIR phải kết thúc bằng dấu /, ví dụ ./ hoặc /public_html/hoc-claude/"; exit 1 ;;
+          esac
+
+      - name: Đồng bộ thư mục site lên hosting
+        if: env.DU_THONG_TIN == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ secrets.FTP_PROTOCOL || 'ftps' }}
+          local-dir: ./site/
+          server-dir: ${{ secrets.FTP_SERVER_DIR }}

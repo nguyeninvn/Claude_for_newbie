@@ -1,0 +1,125 @@
+{
+  "_huong-dan": "BẢNG DỮ KIỆN HAY THAY ĐỔI. Mọi con số về mô hình, giá, giới hạn chỉ ghi Ở ĐÂY rồi được chèn vào bài bằng {{dk:khóa}} hoặc khối ```bang-du-kien. Khi nguồn chính thức đổi: sửa giá trị, sửa 'ngay' thành ngày vừa kiểm chứng, giữ 'nguon'. Công cụ dựng sẽ cảnh báo dữ kiện quá hạn kiểm chứng.",
+  "gia-tri": {
+    "mo-hinh.manh-nhat": {"v": "Claude Fable 5.2", "ngay": "2026-12-02", "nguon": "https://platform.claude.com/docs/en/models/overview"},
+    "mo-hinh.nen-dung": {"v": "Claude Opus 5.5", "ngay": "2026-12-02", "nguon": "https://platform.claude.com/docs/en/models/overview"},
+    "mo-hinh.can-bang": {"v": "Claude Sonnet 5.5", "ngay": "2026-12-02", "nguon": "https://platform.claude.com/docs/en/models/overview"},
+    "mo-hinh.nhanh": {"v": "Claude Haiku 5.5", "ngay": "2026-12-02", "nguon": "https://platform.claude.com/docs/en/models/overview"},
+    "kien-thuc.moc": {"v": "tháng 6/2026", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/8114494-how-up-to-date-is-claude-s-training-data"},
+    "ngu-canh.toi-da": {"v": "1 triệu token", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work"},
+    "gia.pro-thang": {"v": "20 USD mỗi tháng", "ngay": "2026-12-02", "nguon": "https://claude.com/pricing"},
+    "gia.pro-nam": {"v": "17 USD mỗi tháng khi trả một lần 200 USD cho cả năm", "ngay": "2026-12-02", "nguon": "https://claude.com/pricing"},
+    "gia.max": {"v": "100 USD mỗi tháng", "ngay": "2026-12-02", "nguon": "https://claude.com/pricing"},
+    "gia.ultra": {"v": "200 USD mỗi tháng", "ngay": "2026-12-02", "nguon": "https://claude.com/pricing"},
+    "du-an.mien-phi": {"v": "5", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/9517075-what-are-projects"},
+    "tep.moi-chat": {"v": "20 tệp", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"},
+    "tep.dung-luong": {"v": "500 MB", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"},
+    "tep.du-an": {"v": "30 MB", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"},
+    "tep.pdf-trang": {"v": "1000 trang", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"},
+    "tep.pdf-hinh": {"v": "100 trang", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"},
+    "tuoi.toi-thieu": {"v": "18", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/8114491-get-started-with-claude"},
+    "artifact.luu-tru": {"v": "100 MB hoặc 25.000 bản ghi cho mỗi artifact", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"},
+    "connector.tu-them-mien-phi": {"v": "một", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"}
+  },
+  "bang": {
+    "mo-hinh": {
+      "tieu-de": "Bốn mô hình Claude đang dùng trong ứng dụng",
+      "cot": ["Mô hình", "Hợp với việc gì", "Tốc độ", "Có ở gói nào"],
+      "hang": [
+        ["**Claude Haiku 5.5**", "Việc nhanh, gọn, số lượng nhiều: hỏi đáp ngắn, phân loại, trích thông tin", "Nhanh nhất", "Mọi gói, kể cả Free"],
+        ["**Claude Sonnet 5.5**", "Cân bằng giữa tốc độ và độ thông minh, hợp với việc hằng ngày", "Nhanh", "Mọi gói, kể cả Free"],
+        ["**Claude Opus 5.5**", "Việc khó và dài hơi: phân tích sâu, lập trình, giao việc nhiều bước", "Vừa", "Pro trở lên"],
+        ["**Claude Fable 5.2**", "Bài toán khó nhất, cần suy luận rất sâu hoặc tự làm việc rất lâu", "Vừa", "Pro (trả bằng usage credits); Max và Ultra (tính vào hạn mức tuần, tối đa một nửa)"]
+      ],
+      "ghi-chu": "Cả bốn mô hình có cửa sổ ngữ cảnh tới 1 triệu token và mốc kiến thức tháng 6/2026. Claude Mythos 5.2 dùng chung nền với Fable 5.2 nhưng chỉ dành cho tổ chức đã qua chương trình xác minh của Anthropic.",
+      "ngay": "2026-12-02",
+      "nguon": [
+        {"ten": "Models overview", "url": "https://platform.claude.com/docs/en/models/overview"},
+        {"ten": "Bảng giá Claude", "url": "https://claude.com/pricing"},
+        {"ten": "Claude Fable models on your plan", "url": "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan"}
+      ]
+    },
+    "goi-ca-nhan": {
+      "tieu-de": "Các gói cho cá nhân",
+      "cot": ["Gói", "Giá", "Mức dùng", "Điểm đáng chú ý"],
+      "hang": [
+        ["**Free**", "0 USD", "Có giới hạn theo phiên 5 giờ và theo tuần", "Chat trên web, máy tính, điện thoại. Tìm web, tạo tệp và chạy mã, trí nhớ, kết nối ứng dụng. Artifacts gồm Design, Slides, Docs. Tối đa 5 dự án. Mô hình Sonnet và Haiku."],
+        ["**Pro**", "20 USD/tháng, hoặc 17 USD/tháng nếu trả cả năm (200 USD)", "Nhiều hơn Free", "Thêm mô hình Opus, Research, giao việc và đặt lịch, Claude Code, Claude in Chrome, Claude trong Microsoft 365 và Google Workspace, Claude Data, Sheets và Whiteboards (beta). Fable trả riêng bằng usage credits."],
+        ["**Max**", "100 USD/tháng", "Gấp 5 lần Pro", "Fable nằm trong gói (tối đa một nửa hạn mức tuần). Được ưu tiên giờ cao điểm, dùng sớm tính năng mới, kèm 100 USD tín dụng API mỗi tháng."],
+        ["**Ultra**", "200 USD/tháng", "Gấp 10 lần Pro theo tuần; tài khoản đã xác minh không bị giới hạn theo phiên 5 giờ", "Như Max, kèm 200 USD tín dụng API mỗi tháng."]
+      ],
+      "ghi-chu": "Giá chưa gồm thuế và có thể thay đổi. Tốc độ chạm giới hạn tùy mô hình, độ dài cuộc trò chuyện và kích thước tệp.",
+      "ngay": "2026-12-02",
+      "nguon": [{"ten": "Bảng giá Claude", "url": "https://claude.com/pricing"}]
+    },
+    "goi-nhom": {
+      "tieu-de": "Các gói cho nhóm và tổ chức",
+      "cot": ["Gói", "Dành cho", "Giá", "Thêm so với gói cá nhân"],
+      "hang": [
+        ["**Team**", "Nhóm từ 2 đến 150 người", "Ghế Standard: 20 USD/người/tháng trả theo năm, 25 USD trả theo tháng. Ghế Premium: 100 USD hoặc 125 USD.", "Thanh toán và quản trị tập trung, đăng nhập một lần (SSO), kiểm soát connectors, Claude Tag trong Slack, tìm kiếm nội bộ, chia sẻ Projects. Mặc định không dùng nội dung của nhóm để huấn luyện mô hình."],
+        ["**Enterprise**", "Tổ chức lớn", "20 USD/ghế/tháng cộng phí sử dụng theo giá API, tối thiểu 20 ghế, trả theo năm", "Thêm phân quyền theo vai trò, SCIM, nhật ký kiểm toán, Compliance API, tùy chỉnh thời gian lưu dữ liệu, lựa chọn sẵn sàng cho HIPAA."]
+      ],
+      "ngay": "2026-12-02",
+      "nguon": [{"ten": "Bảng giá Claude", "url": "https://claude.com/pricing"}]
+    },
+    "tinh-nang-theo-goi": {
+      "tieu-de": "Tính năng nào có ở gói nào",
+      "cot": ["Tính năng", "Free", "Pro, Max, Ultra"],
+      "hang": [
+        ["Trò chuyện, tải tệp lên, tìm web", "Có", "Có"],
+        ["Artifacts: Docs, Slides, Design", "Có", "Có"],
+        ["Sheets, Whiteboards, Claude Data", "Không", "Có (Sheets và Whiteboards đang beta)"],
+        ["Projects", "Tối đa 5", "Có"],
+        ["Trí nhớ, chat ẩn danh, Skills, Connectors, giọng nói", "Có", "Có"],
+        ["Tìm lại nội dung các cuộc trò chuyện cũ", "Không", "Có"],
+        ["Research (nghiên cứu sâu)", "Không", "Có"],
+        ["Giao việc dài và đặt lịch tác vụ", "Không", "Có"],
+        ["Claude in Chrome, Claude Code", "Không", "Có"],
+        ["Claude trong Excel, Word, PowerPoint, Outlook", "Không", "Có"],
+        ["Mô hình Opus", "Không", "Có"],
+        ["Mô hình Fable", "Không", "Pro: trả bằng usage credits. Max, Ultra: trong gói"]
+      ],
+      "ngay": "2026-12-02",
+      "nguon": [
+        {"ten": "Bảng giá Claude", "url": "https://claude.com/pricing"},
+        {"ten": "Chat search and memory", "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context"}
+      ]
+    },
+    "loai-artifact": {
+      "tieu-de": "Các loại artifact",
+      "cot": ["Loại", "Dùng để làm gì", "Có ở gói nào"],
+      "hang": [
+        ["**Docs**", "Tài liệu “sống” bạn viết cùng Claude và đồng đội", "Mọi gói"],
+        ["**Slides**", "Bài trình chiếu dựng từ ghi chú hoặc nội dung cuộc trò chuyện", "Mọi gói"],
+        ["**Design**", "Sản phẩm trực quan: mockup, prototype, trang một mặt, landing page", "Mọi gói"],
+        ["**Sheets** (beta)", "Bảng tính có công thức, nhiều tab, bạn và Claude cùng sửa", "Pro trở lên"],
+        ["**Whiteboards** (beta)", "Bảng trắng chung để động não", "Pro trở lên"],
+        ["**Data**", "Dashboard và “câu chuyện dữ liệu” từ nguồn dữ liệu hoặc ứng dụng đã kết nối", "Pro trở lên"],
+        ["**Motion** (beta)", "Video giải thích có chuyển động, xuất ra MP4", "Team và Enterprise"],
+        ["**Trang tự dựng**", "Trang web một trang, sơ đồ, dashboard, công cụ tương tác nhỏ", "Mọi gói"]
+      ],
+      "ngay": "2026-12-02",
+      "nguon": [{"ten": "What are artifacts and how do I use them?", "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"}]
+    },
+    "gioi-han-tep": {
+      "tieu-de": "Giới hạn khi đưa tệp cho Claude",
+      "cot": ["Nội dung", "Giới hạn"],
+      "hang": [
+        ["Số tệp trong một cuộc trò chuyện", "Tối đa 20 tệp"],
+        ["Dung lượng mỗi tệp trong cuộc trò chuyện", "Tối đa 500 MB"],
+        ["Dung lượng mỗi tệp trong Project", "Tối đa 30 MB"],
+        ["Ảnh", "Tối đa 8000 × 8000 điểm ảnh; nên dùng ảnh từ 1000 × 1000 trở lên"],
+        ["PDF", "Tối đa 1000 trang. Đến 100 trang: Claude đọc cả chữ lẫn biểu đồ, hình. Từ 101 trang: chỉ đọc phần chữ"],
+        ["Loại tài liệu", "PDF, DOCX, CSV, TXT, HTML, ODT, RTF, EPUB, JSON, XLSX"],
+        ["Loại ảnh", "JPEG, PNG, GIF, WebP"],
+        ["Tệp Claude tạo hoặc sửa bằng công cụ chạy mã", "Tối đa 30 MB"]
+      ],
+      "ghi-chu": "Nội dung trích ra quá dài vẫn có thể chạm giới hạn token.",
+      "ngay": "2026-12-02",
+      "nguon": [
+        {"ten": "Upload files to Claude", "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"},
+        {"ten": "Create and edit files with Claude", "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"}
+      ]
+    }
+  }
+}
