@@ -32,8 +32,12 @@ git init -b main
 git remote add origin https://github.com/nguyeninvn/Claude_for_newbie.git
 git fetch origin
 git reset origin/main
+git restore .github
 git branch --set-upstream-to=origin/main
+git status
 ```
+
+Lệnh `git restore .github` lấy về hai tệp workflow, vốn chỉ có trên GitHub. Lệnh cuối phải báo `nothing to commit, working tree clean`. Nếu nó liệt kê tệp khác biệt thì đó là những chỗ bản trên máy đã lệch so với GitHub: xem từng tệp rồi quyết định giữ bản nào.
 
 Từ đó, lấy bản mới về bằng `git pull` trước khi sửa. Sửa xong thì chạy `python3 cong-cu/dung.py` để kiểm tra, rồi commit và đẩy lên.
 
