@@ -2,7 +2,7 @@
 tieu-de: Claude là gì, và không phải là gì
 tom-tat: Hiểu đúng về Claude trong vài phút: nó là ai, làm được gì, và vì sao không nên dùng nó như một ô tìm kiếm.
 thoi-luong: 8
-kiem-chung: 2026-12-02
+kiem-chung: 2026-12-03
 cap-nhat: 2026-12-02
 tu-khoa: ["claude", "anthropic", "trợ lý AI", "chatbot", "giới thiệu", "là gì"]
 ---

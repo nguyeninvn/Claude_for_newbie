@@ -1,11 +1,12 @@
 {
-  "lan-quet-cuoi": "2026-12-02",
-  "ghi-chu": "Tệp này do quy trình cập nhật hằng ngày ghi. 'lan-quet-cuoi' là ngày gần nhất đã đối chiếu các nguồn chính thức; 'muc-moi-nhat-da-xu-ly' là ngày của mục mới nhất đã đưa vào kho ở từng nguồn.",
+  "lan-quet-cuoi": "2026-12-03",
+  "ghi-chu": "Tệp này do quy trình cập nhật hằng ngày ghi. 'lan-quet-cuoi' là ngày gần nhất đã đối chiếu các nguồn chính thức; 'muc-moi-nhat-da-xu-ly' là ngày của mục mới nhất đã xem xét ở từng nguồn, kể cả mục bị bỏ qua theo tiêu chí lọc.",
   "muc-moi-nhat-da-xu-ly": {
     "release-notes-ung-dung": "2026-12-01",
-    "anthropic-news": "2026-11-20",
+    "anthropic-news": "2026-12-02",
     "claude-blog": "2026-11-17",
-    "release-notes-nen-tang": "2026-11-09"
+    "release-notes-nen-tang": "2026-12-01"
   },
-  "bai-soat-gan-nhat": ""
+  "bai-soat-gan-nhat": "claude-la-gi",
+  "ton-dong": []
 }
