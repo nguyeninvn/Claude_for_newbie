@@ -1,9 +1,9 @@
 {
   "_huong-dan": "BẢNG DỮ KIỆN HAY THAY ĐỔI. Mọi con số về mô hình, giá, giới hạn chỉ ghi Ở ĐÂY rồi được chèn vào bài bằng {{dk:khóa}} hoặc khối ```bang-du-kien. Khi nguồn chính thức đổi: sửa giá trị, sửa 'ngay' thành ngày vừa kiểm chứng, giữ 'nguon'. Công cụ dựng sẽ cảnh báo dữ kiện quá hạn kiểm chứng.",
   "gia-tri": {
-    "mo-hinh.manh-nhat": {"v": "Claude Fable 5.2", "ngay": "2026-12-02", "nguon": "https://platform.claude.com/docs/en/models/overview"},
-    "mo-hinh.nen-dung": {"v": "Claude Opus 5.5", "ngay": "2026-12-02", "nguon": "https://platform.claude.com/docs/en/models/overview"},
-    "mo-hinh.can-bang": {"v": "Claude Sonnet 5.5", "ngay": "2026-12-02", "nguon": "https://platform.claude.com/docs/en/models/overview"},
+    "mo-hinh.manh-nhat": {"v": "Claude Fable 5.2", "ngay": "2026-12-03", "nguon": "https://platform.claude.com/docs/en/models/overview"},
+    "mo-hinh.nen-dung": {"v": "Claude Opus 5.5", "ngay": "2026-12-03", "nguon": "https://platform.claude.com/docs/en/models/overview"},
+    "mo-hinh.can-bang": {"v": "Claude Sonnet 5.5", "ngay": "2026-12-03", "nguon": "https://platform.claude.com/docs/en/models/overview"},
     "mo-hinh.nhanh": {"v": "Claude Haiku 5.5", "ngay": "2026-12-02", "nguon": "https://platform.claude.com/docs/en/models/overview"},
     "kien-thuc.moc": {"v": "tháng 6/2026", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/8114494-how-up-to-date-is-claude-s-training-data"},
     "ngu-canh.toi-da": {"v": "1 triệu token", "ngay": "2026-12-02", "nguon": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work"},

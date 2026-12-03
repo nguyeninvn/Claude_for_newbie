@@ -136,7 +136,7 @@ python3 cong-cu/dung.py
 Cập nhật `noi-dung/cap-nhat/_trang-thai.json`:
 
 - `lan-quet-cuoi`: ngày hôm nay.
-- `muc-moi-nhat-da-xu-ly`: ngày của mục mới nhất đã xử lý ở từng nguồn.
+- `muc-moi-nhat-da-xu-ly`: ngày của mục mới nhất đã xem xét ở từng nguồn, kể cả mục bị bỏ qua theo tiêu chí lọc ở mục 3. Nhờ đó lượt sau không phải xét lại.
 - `bai-soat-gan-nhat`: id bài vừa soát ở mục 5.
 - `ton-dong`: danh sách việc chưa kịp làm (xóa những việc đã xong).
 
